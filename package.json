@@ -9,9 +9,18 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@sparticuz/chromium-min": "^149.0.0",
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.107.0",
+    "anthropic": "^0.0.0",
+    "groq-sdk": "^1.2.1",
     "next": "16.2.7",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer": "^25.1.0",
+    "puppeteer-core": "^25.1.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
